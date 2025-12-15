@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrácia</title>
+    <link rel="stylesheet" href="test.css">
+    <link rel="icon" type="image/x-icon" href="logot.ico">
+    <style>
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.tariff-box label {
+    font-size: 1.1em;
+    font-weight: 500;
+    color: #ffffff;
+    margin-bottom: 8px;
+    transition: color 0.3s;
+}
+
+.tariff-box input[type="text"],
+.tariff-box input[type="email"],
+.tariff-box input[type="password"],
+.tariff-box input[type="date"],
+.tariff-box select {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #25926e;
+    border-radius: 10px;
+    background-color: rgba(29, 64, 59, 0.7);
+    color: #ffffff;
+    font-size: 1em;
+    font-family: 'Roboto', sans-serif;
+    transition: border-color 0.3s, background-color 0.3s, box-shadow 0.3s;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+}
+
+.tariff-box input::placeholder {
+    color: #99a9a7;
+    font-weight: 300;
+}
+
+.tariff-box input:focus,
+.tariff-box select:focus {
+    border-color: #ffcc00;
+    background-color: rgba(29, 64, 59, 0.9);
+    box-shadow: 0 0 10px rgba(255, 204, 0, 0.5);
+}
+
+.tariff-box select {
+    background-image: url('data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%23ffffff%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13.2-5.4H18.6a17.6%2017.6%200%200%200-13.2%205.4%2017.6%2017.6%200%200%200%200%2024.9l129.5%20129.5c6.8%206.8%2017.6%206.8%2024.3%200L287%2094.3a17.6%2017.6%200%200%200%200-24.9z%22%2F%3E%3C%2Fsvg%3E');
+    background-repeat: no-repeat;
+    background-position: right 10px top 50%;
+    background-size: 12px auto;
+    padding-right: 35px;
+}
+
+.tariff-box input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    min-width: 20px;
+    border: 2px solid #25926e;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.tariff-box a.contact-button.card-button {
+    background-color: transparent !important;
+    color: #25926e !important;
+    padding: 0 !important;
+    font-size: 1em !important;
+    text-decoration: underline !important;
+    display: inline !important;
+}
+
+.tariff-box a.contact-button.card-button:hover {
+    color: #ffcc00 !important;
+    background-color: transparent !important;
+    text-decoration: underline;
+}
+    </style>
+</head>
+<body>
+    <div class="back faq-page-back" style="min-height: 100vh;"> 
+<header>      
+        <a href="index.html" id="logo-link">
+            <div id="logo">
+        <span>EDIS</span>
+            </div>
+        </a>
+
+        <button class="hamburger" id="hamburger-menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+    </button>
+    
+    <div id="about">
+        <a href="about.html">O nás</a>
+        <a href="options.html">Možnosti</a>
+        <a href="contacts.html">Kontakty</a>
+        <a href="FAG.html">FAG</a>
+        <a href="registration.html" class="account_button">Account</a>
+    </div>
+</header>
+
+        <section id="registration-section" class="fade-in" style="
+            padding: 150px 0 120px; 
+            display: flex; 
+            justify-content: center; 
+            align-items: center; 
+            min-height: 100vh;">
+
+            <form class="tariff-box" id="registration-form" style="max-width: 500px; width: 90%; margin-top: 0;">
+                
+                <h3 style="text-align: center; margin-bottom: 30px;">REGISTRÁCIA</h3>
+                
+                <div class="form-group fade-in" style="--animation-delay: 0.1s; margin-bottom: 20px;">
+                    <label for="name">Meno a Priezvisko:</label>
+                    <input type="text" id="name" name="name" required placeholder="Ján Novák">
+                </div>
+                
+                <div class="form-group fade-in" style="--animation-delay: 0.2s; margin-bottom: 20px;">
+                    <label for="gender">Pohlavie:</label>
+                    <select id="gender" name="gender">
+                        <option value="male">Muž</option>
+                        <option value="female">Žena</option>
+                        <option value="other">Iné</option>
+                        <option value="prefer_not_to-say">Nechcem uviesť</option>
+                    </select>
+                </div>
+                
+                <div class="form-group fade-in" style="--animation-delay: 0.3s; margin-bottom: 20px;">
+                    <label for="dob">Dátum Narodenia:</label>
+                    <input type="date" id="dob" name="dob" required>
+                </div>
+                
+                <div class="form-group fade-in" style="--animation-delay: 0.4s; margin-bottom: 20px;">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required placeholder="vas.email@priklad.sk">
+                </div>
+                
+                <div class="form-group fade-in" style="--animation-delay: 0.5s; margin-bottom: 20px;">
+                    <label for="password">Heslo:</label>
+                    <input type="password" id="password" name="password" required minlength="8" placeholder="Minimálne 8 znakov">
+                </div>
+                
+                <div class="fade-in" style="--animation-delay: 0.6s; margin-bottom: 30px; margin-top: 30px; display: flex; align-items: center;">
+                    <input type="checkbox" id="terms" name="terms" required style="margin-right: 15px;">
+                    <label for="terms" style="line-height: 1.4; color: #cccccc;">
+                        Súhlasím s našimi 
+                        <a href="rules.html" class="contact-button card-button" style="text-decoration: none; display: inline; padding: 5 0 5 0;">podmienkami a pravidlami</a> 
+                    </label>
+                </div>
+                
+                <button type="submit" class="contact-button card-button">
+                    VYTVORIŤ ÚČET
+                </button>
+            </form>
+        </section>
+        
+    </div>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-logo">
+                <span class="logo-text">EDIS KRESBA</span>
+                <p class="copyright-mobile">&copy; 2025 Všetky práva vyhradené.</p>
+            </div>
+            <div class="footer-links">
+                <a href="rules.html" title="Pravidlá používania">Pravidlá používania</a>
+                <a href="error404.html" title="Politika Cookies">Politika Cookies</a>
+                <a href="error404.html" title="Ochrana osobných údajov">Ochrana osobných údajov</a>
+            </div>
+            <div class="footer-info">
+                <p>Online kurzy kreslenia a digitálneho umenia.</p>
+                <p>Vytvorené umelcami pre umelcov.</p>
+            </div>
+        </div>
+        <div class="footer-bottom-line">
+            <p class="copyright-desktop">&copy; 2025 EDIS. Všetky práva vyhradené.</p>
+        </div>
+    </footer>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="script.js"></script> 
+    
+    <div id="scroll-to-top" title="up">
+        &#9650; 
+    </div>
+</body>
+</html>
